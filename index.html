@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="/main.js" type="module" defer></script>
+    <title>Document</title>
+  </head>
+  <body>
+<div>
+    
+</div>
+<form id="bookForm">
+    <input type="text" id="titleInput" required placeholder="book title">
+    <input type="text" id="authorInput"required placeholder="author">
+    
+    <button type="submit">Add book to list</button>
+</form>
+<h1>Books</h1>
+<p><strong>favoriter</strong> visas med <strong>fet stil</strong> för att du lätt ska se dem.</p>
+
+<label for="filterSelect">Filter:</label>
+<select id="filterSelect">
+  <option value="all">Alla böcker</option>
+  <option value="favorites">Endast favoriter</option>
+</select>
+
+<label for="sortSelect">Sortera:</label>
+<select id="sortSelect">
+  <option value="order-asc">Lagt till: först - sist</option>
+  <option value="order-desc">Lagt till: sist - först</option>
+  <option value="title-asc">Titel: A - Ö</option>
+  <option value="title-desc">Titel: Ö - A</option>
+  <option value="author-asc">Författare: A - Ö</option>
+  <option value="author-desc">Författare: Ö - A</option>
+</select>
+
+<ul id="bookList">
+</ul>
+  </body>
+</html>
